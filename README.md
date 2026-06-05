@@ -1,10 +1,6 @@
 # GPU-Accelerated Real-Time Face Recognition Pipeline
 
 <p align="center">
-  <img src="assets/banner.png" alt="Face Recognition System Banner" width="800" style="border-radius: 8px;"/>
-</p>
-
-<p align="center">
   <img src="https://img.shields.io/badge/Python-3.8+-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python Badge"/>
   <img src="https://img.shields.io/badge/PyTorch-2.0+-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch Badge"/>
   <img src="https://img.shields.io/badge/CUDA-11.8-76B900?style=for-the-badge&logo=nvidia&logoColor=white" alt="CUDA GPU Badge"/>
@@ -111,8 +107,6 @@ python main.py
 
 ## 📁 Repository Structure
 ```text
-├── assets/
-│   └── face_recognition_banner.png  # Project illustration assets
 ├── database/
 │   └── face_encodings.pkl           # Persisted binary facial embeddings
 ├── utils/
